@@ -1,5 +1,9 @@
 source "https://rubygems.org"
 
+gem "base64"
+gem "bigdecimal"
+gem "logger"
+gem "csv"
 gem "jekflix"
 gem "kramdown"
 gem "kramdown-parser-gfm"
