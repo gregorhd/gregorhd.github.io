@@ -197,7 +197,7 @@ Und jetzt? Die Frage stellt sich fast gar nicht.
 
 Ein letzter Nachtrag: nach meinem Wechsel zu Rabot Energy, bin ich auf ihr [Rabot Flow](https://www.rabot.energy/batteriespeicher/) Angebot aufmerksam geworden.
 
-Und darum geht‘s: Was wäre, wenn man den Strom, wenn er günstig ist, speichern und, wenn er teuer ist, einfach selbst nutzen könnte? Besser noch: was wäre, wenn ich alles, was ich an günstigem Speicherstrom *nicht* verbrauche (z.B. weil ich weiterhin meine Verbräuche auf die „Täler“ der Strompreiskurve verlagere), dann zu den höheren Preisen ins Netz einspeisen könnte und noch dafür bezahlt werde?
+Und darum geht‘s: Was wäre, wenn man den Strom, wenn er günstig ist, speichern und, wenn er teuer ist, einfach den günstigen Speicherstrom statt des teuren Netzstroms nutzen könnte? Besser noch: was wäre, wenn ich alles, was ich an günstigem Speicherstrom *nicht* verbrauche (z.B. weil ich weiterhin meine Verbräuche auf die „Täler“ der Strompreiskurve verlagere), dann zu den höheren Preisen ins Netz einspeisen könnte und noch dafür bezahlt werde?
 
 Geht das alles automatisch, ohne Elektriker und ohne PV-Anlage?
 
