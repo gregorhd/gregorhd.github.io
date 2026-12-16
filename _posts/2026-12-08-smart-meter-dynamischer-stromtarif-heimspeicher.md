@@ -203,7 +203,7 @@ Geht das alles automatisch, ohne Elektriker und ohne PV-Anlage?
 
 **Geht!**
 
-Sobald der Heimspeicher von Marstek (ein modular erweiterbarer Venus A mit 2,12 kWh Kapazität) in der App und im [Marktstammdatenregister](https://www.marktstammdatenregister.de/MaStR) registriert ist, erfahre ich transparent aufgeschlüsselt, was ich an Mehrausgaben für Ladekosten habe, was ich durch den Eigenverbrauch der günstigeren Energie spare und was ich durch die Einspeisung ins Netz eingenommen habe.
+Sobald der Heimspeicher von Marstek (ein Venus A mit 2,12 kWh Kapazität) in der App und im [Marktstammdatenregister](https://www.marktstammdatenregister.de/MaStR) registriert ist, erfahre ich transparent aufgeschlüsselt, was ich an Mehrausgaben für Ladekosten habe, was ich durch den Eigenverbrauch der günstigeren Energie spare und was ich durch die Einspeisung ins Netz eingenommen habe.
 
 ![Rabot Flow: Preisvorteil des Heimspeichers](/assets/img/uploads/2026-12-08-smart-meter-dynamischer-stromtarif-heimspeicher/16_rabot-flow-preisvorteil.png)
 
